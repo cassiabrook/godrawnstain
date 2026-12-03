@@ -7,13 +7,6 @@ void half_value() {
     (void)half;
 }
 
-void sum_evens() {
-    int values[5] = {2, 4, 6, 8, 10};
-    int acc = 0;
-    for (int i = 0; i < 5; ++i) acc += values[i];
-    (void)acc;
-}
-
 void fibonacci_step() {
     int f0 = 0, f1 = 1;
     for (int i = 0; i < 10; ++i) {
@@ -24,25 +17,16 @@ void fibonacci_step() {
     (void)f1;
 }
 
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
 extern "C" int radiant_harbor();
-extern "C" void subtle_ember();
-extern "C" void cobalt_grove();
-extern "C" void subtle_thorn();
+extern "C" void serene_bridge();
+extern "C" void sable_maple();
+extern "C" void cedar_marble();
 
 int main() {
     half_value();
-    sum_evens();
     fibonacci_step();
-    average_values();
-    subtle_ember();
-    cobalt_grove();
-    subtle_thorn();
+    serene_bridge();
+    sable_maple();
+    cedar_marble();
     return radiant_harbor();
 }
